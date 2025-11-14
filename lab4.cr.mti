@@ -1,0 +1,63 @@
+{F:/Studies/College/third year/154/lab4/ucsbece154a_defines.svh} {1 {vlog -work work -sv -stats=none {F:/Studies/College/third year/154/lab4/ucsbece154a_defines.svh}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+
+Top level modules:
+	--none--
+
+} {} {}} {F:/Studies/College/third year/154/lab4/ucsbece154a_alu.sv} {1 {vlog -work work -sv -stats=none {F:/Studies/College/third year/154/lab4/ucsbece154a_alu.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module ucsbece154a_alu
+
+Top level modules:
+	ucsbece154a_alu
+
+} {} {}} {F:/Studies/College/third year/154/lab4/ucsbece154a_datapath.sv} {1 {vlog -work work -sv -stats=none {F:/Studies/College/third year/154/lab4/ucsbece154a_datapath.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module ucsbece154a_datapath
+
+Top level modules:
+	ucsbece154a_datapath
+
+} {} {}} {F:/Studies/College/third year/154/lab4/ucsbece154a_dmem.sv} {1 {vlog -work work -sv -stats=none {F:/Studies/College/third year/154/lab4/ucsbece154a_dmem.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module ucsbece154a_dmem
+
+Top level modules:
+	ucsbece154a_dmem
+
+} {} {}} {F:/Studies/College/third year/154/lab4/ucsbece154a_riscv.sv} {1 {vlog -work work -sv -stats=none {F:/Studies/College/third year/154/lab4/ucsbece154a_riscv.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module ucsbece154a_riscv
+
+Top level modules:
+	ucsbece154a_riscv
+
+} {} {}} {F:/Studies/College/third year/154/lab4/ucsbece154a_top.sv} {1 {vlog -work work -sv -stats=none {F:/Studies/College/third year/154/lab4/ucsbece154a_top.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module ucsbece154a_top
+
+Top level modules:
+	ucsbece154a_top
+
+} {} {}} {F:/Studies/College/third year/154/lab4/ucsbece154a_imem.sv} {1 {vlog -work work -sv -stats=none {F:/Studies/College/third year/154/lab4/ucsbece154a_imem.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module ucsbece154a_imem
+
+Top level modules:
+	ucsbece154a_imem
+
+} {} {}} {F:/Studies/College/third year/154/lab4/ucsbece154a_top_tb.sv} {1 {vlog -work work -sv -stats=none {F:/Studies/College/third year/154/lab4/ucsbece154a_top_tb.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module ucsbece154a_top_tb
+
+Top level modules:
+	ucsbece154a_top_tb
+
+} {} {}} {F:/Studies/College/third year/154/lab4/ucsbece154a_rf.sv} {1 {vlog -work work -sv -stats=none {F:/Studies/College/third year/154/lab4/ucsbece154a_rf.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module ucsbece154a_rf
+
+Top level modules:
+	ucsbece154a_rf
+
+} {} {}}
